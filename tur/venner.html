@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>👥 Venner</h1>
+
+    <!-- JavaScript finner dette elementet og viser brukernavnet her. -->
+    <p>Innlogget bruker: <strong id="bruker"></strong></p>
+
+    <!-- Navnet sendes til script.js når skjemaet innleveres. -->
+    <form id="venn-skjema">
+        <label for="venn-navn">Legg til en venn:</label>
+        <input type="text" id="venn-navn" required>
+        <button type="submit">Legg til</button>
+    </form>
+
+    <h2>Min liste</h2>
+    <!-- Denne div-en blir fylt med <p>-elementer av JavaScript. -->
+    <div id="venn-liste"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

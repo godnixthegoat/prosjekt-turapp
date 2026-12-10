@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css"> 
+     <style>
+        body {
+             font-family: "Comic Sans MS", "Comic Sans", cursive;
+        }
+    </style>
+        
+</head>
+<body>
+
+    <!-- Hver knapp sender et sidenavn til visSide-funksjonen i script.js. -->
+    <div class="bottom-nav">
+
+    <button onclick="visSide('planlegg')">
+        <span>📅</span>
+        Planlegg tur
+    </button>
+
+    <button onclick="visSide('logg')">
+        <span>▶️</span>
+        Logg tur
+    </button>
+
+    <button onclick="visSide('statistikk')">
+        <span>📊</span>
+        Se statistikk
+    </button>
+
+    <button onclick="visSide('utfordringer')">
+        <span>🏆</span>
+        Utfordringer
+    </button>
+
+    <button onclick="visSide('venner')">
+        <span>👥</span>
+        Venner
+    </button>
+
+    <button onclick="visSide('innlogging')">
+        <span>🔐</span>
+        Logg inn
+    </button>
+
+    </div>
+
+    <div class="overskrift">
+         <h1>Velkommen til Ut på tur</h1>
+    </div>
+
+     <div id="innhold">
+        <!-- iframe åpner HTML-sider inne i hovedsiden. -->
+        <iframe id="ramme" src="login.html">
+        </iframe> 
+    </div>
+     <img src="turbilde.jpg" alt="turbilde" class="bakgrunnsbilde">
+
+
+    
+
+    
+    <script src="script.js"></script>
+</body>
+</html>

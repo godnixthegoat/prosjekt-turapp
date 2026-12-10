@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logg inn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>🔐 Logg inn</h1>
+
+    <!-- id gjør at JavaScript kan finne dette skjemaet. -->
+    <form id="login-skjema">
+        <!-- label og input hører sammen via for-attributtet og id-en. -->
+        <label for="brukernavn">Brukernavn:</label>
+        <input type="text" id="brukernavn" required>
+
+        <!-- type="password" skjuler det brukeren skriver. -->
+        <label for="passord">Passord:</label>
+        <input type="password" id="passord" required>
+
+        <button type="submit">Logg inn</button>
+    </form>
+
+    <!-- JavaScript skriver meldingen om innlogging i dette avsnittet. -->
+    <p id="login-melding"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>

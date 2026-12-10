@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logg tur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>▶️ Logg tur</h1>
+    <p>Fyll inn informasjonen om turen din.</p>
+    
+    <form id="tur-skjema">
+        <label for="navn">Turenavn:</label>
+        <input type="text" id="navn" placeholder="Fløyen rundt" required>
+
+        <label for="distanse">Distanse i kilometer:</label>
+        <input type="number" id="distanse" min="1" step="0.1" required>
+
+        <label for="tid">Tid i minutter:</label>
+        <input type="number" id="tid" min="1" required>
+
+        <button type="submit">Logg tur</button>
+    </form>
+
+    <p id="melding"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
